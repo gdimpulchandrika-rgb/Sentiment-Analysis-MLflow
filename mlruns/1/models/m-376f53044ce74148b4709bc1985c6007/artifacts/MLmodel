@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/dadof/OneDrive/Desktop/Sentiment_app/mlruns/1/models/m-376f53044ce74148b4709bc1985c6007/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.11
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-376f53044ce74148b4709bc1985c6007
+model_size_bytes: 1692
+model_uuid: m-376f53044ce74148b4709bc1985c6007
+prompts: null
+run_id: dc00c15e11e74bfca95c21e757540d1f
+utc_time_created: '2026-02-22 06:13:42.068611'
